@@ -48,7 +48,7 @@ x install watchexec
 
 ## 流行度
 
-- **Star**: 7,361 · **Fork**: 215 · **开放 issue**: 373 · **贡献者**: 96
+- **Star**: 7,371 · **Fork**: 215 · **开放 issue**: 373 · **贡献者**: 96
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install watchexec
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 3 | 10 | 0 | 1 | 6 |
-| last60d | 2026-09-30 | 2 | 20 | 13 | 1 | 2 | 48 |
-| 90d | 2026-08-31 | 5 | 35 | 13 | 4 | 3 | 70 |
-| last180d | 2026-06-02 | 8 | 73 | 13 | 5 | 5 | 147 |
-| 360d | 2025-12-04 | 15 | 95 | 13 | 12 | 8 | 202 |
-| last720d | 2024-12-09 | 19 | 113 | 13 | 41 | 9 | 386 |
+| 30d | 2026-10-31 | 0 | 3 | 10 | 0 | 1 | 0 |
+| last60d | 2026-10-01 | 2 | 20 | 13 | 1 | 2 | 0 |
+| 90d | 2026-09-01 | 5 | 34 | 13 | 4 | 3 | 0 |
+| last180d | 2026-06-03 | 8 | 73 | 13 | 5 | 5 | 0 |
+| 360d | 2025-12-05 | 15 | 94 | 13 | 11 | 8 | 0 |
+| last720d | 2024-12-10 | 19 | 113 | 13 | 41 | 9 | 386 |
 
 ## Release 资产
 
@@ -202,6 +202,19 @@ x install watchexec
 | [watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha256) | 65 B | `native/linux/x64/musl` |
 | [watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha512) | 129 B | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/watchexec) 上共有 **85** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**44** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.8.0` | ✅ latest |
+| Homebrew | `2.8.0` | ✅ latest |
+| Nix unstable | `2.5.1` | ⚠️ outdated |
+| Void | `2.8.0` | ✅ latest |
+| Alpine edge | `2.8.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.8.0` | ✅ latest |
+
 ## 改进这些数据
 
 watchexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `watchexec` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -211,4 +224,4 @@ watchexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:17:35Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:22:16Z._
