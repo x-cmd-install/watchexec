@@ -14,15 +14,15 @@ x install watchexec
 
 ## 代码洞察
 
-合计: **24,259** 行代码（覆盖前 5 种语言、共 **143** 个文件）。
+合计: **25,277** 行代码（覆盖前 5 种语言、共 **154** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 22,714 | 475 | 3,124 | 115 |
+| Rust | 23,546 | 479 | 3,167 | 115 |
 | Toml | 810 | 18 | 165 | 18 |
 | Svg | 307 | 0 | 0 | 1 |
 | Json | 248 | 0 | 0 | 8 |
-| Python | 109 | 1 | 33 | 1 |
+| Sh | 248 | 21 | 47 | 12 |
 
 ## OpenSSF Scorecard 评分
 
@@ -43,27 +43,27 @@ x install watchexec
 ## 发布
 
 - **最新版本**: `v2.8.0` (2026-10-06)
-- **最近提交**: 2026-11-21
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 132 个
 
 ## 流行度
 
-- **Star**: 7,379 · **Fork**: 215 · **开放 issue**: 373 · **贡献者**: 96
+- **Star**: 7,398 · **Fork**: 217 · **开放 issue**: 373 · **贡献者**: 97
 
 ## 累计统计
 
-- **发布数**: 120 · **已合并 PR**: 404 · **开放 PR**: 14 · **已关闭 issue**: 344 · **开放 issue**: 29 · **提交数**: 1768
+- **发布数**: 120 · **已合并 PR**: 406 · **开放 PR**: 13 · **已关闭 issue**: 346 · **开放 issue**: 27 · **提交数**: 1775
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 3 | 11 | 0 | 1 | 4 |
-| last60d | 2026-10-02 | 2 | 15 | 14 | 1 | 2 | 15 |
-| 90d | 2026-09-02 | 5 | 33 | 14 | 4 | 3 | 62 |
-| last180d | 2026-06-04 | 8 | 73 | 14 | 5 | 5 | 147 |
-| 360d | 2025-12-06 | 15 | 94 | 14 | 11 | 8 | 201 |
-| last720d | 2024-12-11 | 19 | 113 | 14 | 41 | 9 | 386 |
+| 30d | 2026-11-02 | 0 | 4 | 10 | 1 | 0 | 7 |
+| last60d | 2026-10-03 | 1 | 17 | 13 | 2 | 1 | 19 |
+| 90d | 2026-09-03 | 5 | 34 | 13 | 5 | 2 | 66 |
+| last180d | 2026-06-05 | 8 | 75 | 13 | 6 | 4 | 151 |
+| 360d | 2025-12-07 | 15 | 96 | 13 | 13 | 6 | 205 |
+| last720d | 2024-12-12 | 19 | 115 | 13 | 43 | 7 | 393 |
 
 ## Release 资产
 
@@ -202,19 +202,6 @@ x install watchexec
 | [watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha256) | 65 B | `native/linux/x64/musl` |
 | [watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha512) | 129 B | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/watchexec) 上共有 **85** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**44** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.8.0` | ✅ latest |
-| Homebrew | `2.8.0` | ✅ latest |
-| Nix unstable | `2.5.1` | ⚠️ outdated |
-| Void | `2.8.0` | ✅ latest |
-| Alpine edge | `2.8.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.8.0` | ✅ latest |
-
 ## 改进这些数据
 
 watchexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `watchexec` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -224,4 +211,4 @@ watchexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:09:33Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:24:08Z._
