@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,435 · **Forks**: 220 · **Open issues**: 373 · **Contributors**: 97
+- **Stars**: 7,462 · **Forks**: 221 · **Open issues**: 373 · **Contributors**: 97
 
 ## Totals (cumulative)
 
-- **Releases**: 120 · **Merged PRs**: 406 · **Open PRs**: 17 · **Closed issues**: 346 · **Open issues**: 27 · **Commits**: 1775
+- **Releases**: 120 · **Merged PRs**: 406 · **Open PRs**: 18 · **Closed issues**: 346 · **Open issues**: 27 · **Commits**: 1775
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 8 | 1 | 0 | 7 |
-| last60d | 2026-10-07 | 0 | 12 | 17 | 2 | 1 | 19 |
-| 90d | 2026-09-07 | 3 | 32 | 17 | 5 | 1 | 66 |
-| last180d | 2026-06-09 | 8 | 75 | 17 | 6 | 4 | 151 |
-| 360d | 2025-12-11 | 15 | 96 | 17 | 12 | 6 | 205 |
-| last720d | 2024-12-16 | 19 | 114 | 17 | 41 | 7 | 391 |
+| 30d | 2026-11-08 | 0 | 4 | 8 | 1 | 0 | 7 |
+| last60d | 2026-10-09 | 0 | 11 | 16 | 2 | 1 | 16 |
+| 90d | 2026-09-09 | 3 | 32 | 17 | 4 | 1 | 65 |
+| last180d | 2026-06-11 | 8 | 75 | 18 | 6 | 4 | 151 |
+| 360d | 2025-12-13 | 15 | 96 | 18 | 12 | 6 | 204 |
+| last720d | 2024-12-18 | 18 | 114 | 18 | 41 | 7 | 391 |
 
 ## Release assets
 
@@ -202,6 +202,19 @@ Lowest-scoring checks:
 | [watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha256) | 65 B | `native/linux/x64/musl` |
 | [watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz.sha512) | 129 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **90** distros on [repology.org](https://repology.org/project/watchexec). **29** are ✅ on the latest upstream release, **45** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.8.0` | ✅ latest |
+| Homebrew | `2.8.0` | ✅ latest |
+| Nix unstable | `2.5.1` | ⚠️ outdated |
+| Void | `2.8.0` | ✅ latest |
+| Alpine edge | `2.8.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.8.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for watchexec lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `watchexec` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -211,4 +224,4 @@ Install metadata for watchexec lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:30:00Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:06:34Z._
