@@ -14,12 +14,12 @@ x install watchexec
 
 ## Code insight
 
-Total: **25,888** lines of code across **155** files in the top 5 languages.
+Total: **25,890** lines of code across **155** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 24,160 | 517 | 3,252 | 116 |
-| Toml | 807 | 18 | 165 | 18 |
+| Toml | 809 | 18 | 166 | 18 |
 | Svg | 307 | 0 | 0 | 1 |
 | Json | 248 | 0 | 0 | 8 |
 | Sh | 248 | 21 | 47 | 12 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.9.0` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 7,466 · **Forks**: 221 · **Open issues**: 373 · **Contributors**: 101
+- **Stars**: 7,473 · **Forks**: 224 · **Open issues**: 374 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 121 · **Merged PRs**: 421 · **Open PRs**: 2 · **Closed issues**: 347 · **Open issues**: 26 · **Commits**: 1820
+- **Releases**: 121 · **Merged PRs**: 423 · **Open PRs**: 3 · **Closed issues**: 347 · **Open issues**: 27 · **Commits**: 1824
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 17 | 2 | 1 | 0 | 39 |
-| last60d | 2026-10-10 | 1 | 24 | 2 | 3 | 0 | 48 |
-| 90d | 2026-09-10 | 4 | 46 | 2 | 4 | 0 | 97 |
-| last180d | 2026-06-12 | 9 | 90 | 2 | 7 | 3 | 184 |
-| 360d | 2025-12-14 | 16 | 111 | 2 | 13 | 5 | 237 |
-| last720d | 2024-12-19 | 19 | 129 | 2 | 42 | 6 | 436 |
+| 30d | 2026-11-10 | 1 | 19 | 3 | 1 | 1 | 41 |
+| last60d | 2026-10-11 | 1 | 26 | 3 | 3 | 1 | 50 |
+| 90d | 2026-09-11 | 4 | 48 | 3 | 4 | 1 | 99 |
+| last180d | 2026-06-13 | 9 | 92 | 3 | 7 | 4 | 186 |
+| 360d | 2025-12-15 | 16 | 111 | 3 | 13 | 6 | 239 |
+| last720d | 2024-12-20 | 19 | 131 | 3 | 42 | 7 | 440 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for watchexec lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:16:17Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:38:24Z._
