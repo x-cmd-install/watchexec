@@ -42,27 +42,165 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.9.0` (2026-12-09)
-- **Last commit**: 2026-12-10
+- **Latest**: `v2.9.1` (2026-12-12)
+- **Last commit**: 2026-12-12
+- **Assets in release**: 132
 
 ## Popularity
 
-- **Stars**: 7,482 · **Forks**: 224 · **Open issues**: 374 · **Contributors**: 102
+- **Stars**: 7,474 · **Forks**: 224 · **Open issues**: 374 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 121 · **Merged PRs**: 423 · **Open PRs**: 6 · **Closed issues**: 347 · **Open issues**: 27 · **Commits**: 1824
+- **Releases**: 122 · **Merged PRs**: 424 · **Open PRs**: 6 · **Closed issues**: 347 · **Open issues**: 27 · **Commits**: 1828
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 19 | 6 | 1 | 1 | 41 |
-| last60d | 2026-10-12 | 1 | 26 | 6 | 3 | 1 | 50 |
-| 90d | 2026-09-12 | 4 | 48 | 6 | 4 | 1 | 99 |
-| last180d | 2026-06-14 | 9 | 92 | 6 | 7 | 4 | 186 |
-| 360d | 2025-12-16 | 16 | 111 | 6 | 13 | 6 | 239 |
-| last720d | 2024-12-21 | 19 | 131 | 6 | 42 | 7 | 440 |
+| 30d | 2026-11-12 | 2 | 20 | 6 | 1 | 1 | 44 |
+| last60d | 2026-10-13 | 2 | 26 | 6 | 3 | 1 | 53 |
+| 90d | 2026-09-13 | 5 | 49 | 6 | 4 | 1 | 102 |
+| last180d | 2026-06-15 | 10 | 93 | 6 | 7 | 4 | 189 |
+| 360d | 2025-12-17 | 17 | 112 | 6 | 13 | 6 | 242 |
+| last720d | 2024-12-22 | 20 | 132 | 6 | 42 | 7 | 444 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [B3SUMS](https://github.com/watchexec/watchexec/releases/download/v2.9.1/B3SUMS) | 3.5 KiB | `other` |
+| [dist-manifest.json](https://github.com/watchexec/watchexec/releases/download/v2.9.1/dist-manifest.json) | 8.6 KiB | `other` |
+| [SHA256SUMS](https://github.com/watchexec/watchexec/releases/download/v2.9.1/SHA256SUMS) | 3.5 KiB | `other` |
+| [SHA512SUMS](https://github.com/watchexec/watchexec/releases/download/v2.9.1/SHA512SUMS) | 5.5 KiB | `other` |
+| [watchexec-2.9.1-aarch64-apple-darwin.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz) | 2.2 MiB | `native/darwin/arm64` |
+| [watchexec-2.9.1-aarch64-apple-darwin.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz.b3) | 65 B | `native/darwin/arm64` |
+| [watchexec-2.9.1-aarch64-apple-darwin.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz.sha256) | 65 B | `native/darwin/arm64` |
+| [watchexec-2.9.1-aarch64-apple-darwin.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz.sha512) | 129 B | `native/darwin/arm64` |
+| [watchexec-2.9.1-aarch64-pc-windows-msvc.zip](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip) | 3.5 MiB | `native/win/arm64` |
+| [watchexec-2.9.1-aarch64-pc-windows-msvc.zip.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip.b3) | 65 B | `native/win/arm64` |
+| [watchexec-2.9.1-aarch64-pc-windows-msvc.zip.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip.sha256) | 65 B | `native/win/arm64` |
+| [watchexec-2.9.1-aarch64-pc-windows-msvc.zip.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip.sha512) | 129 B | `native/win/arm64` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.deb) | 2.5 MiB | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.b3) | 65 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.sha256) | 65 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.sha512) | 129 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm) | 2.9 MiB | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.b3) | 65 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.sha256) | 65 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.sha512) | 129 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz) | 2.5 MiB | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.b3) | 65 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.sha256) | 65 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.sha512) | 129 B | `native/linux/arm64/glibc` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.deb) | 2.6 MiB | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.deb.b3) | 65 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.deb.sha256) | 65 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.deb.sha512) | 129 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.rpm) | 3.0 MiB | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.b3) | 65 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.sha256) | 65 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.sha512) | 129 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz) | 2.6 MiB | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.b3) | 65 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.sha256) | 65 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.sha512) | 129 B | `native/linux/arm64/musl` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb) | 2.6 MiB | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.b3) | 65 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.sha256) | 65 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.sha512) | 129 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm) | 3.1 MiB | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.b3) | 65 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.sha256) | 65 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.sha512) | 129 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz) | 2.6 MiB | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.b3) | 65 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.sha256) | 65 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.sha512) | 129 B | `native/linux/arm/glibc` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.deb) | 3.1 MiB | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.deb.b3) | 65 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.deb.sha256) | 65 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.deb.sha512) | 129 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.rpm) | 3.4 MiB | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.rpm.b3) | 65 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.rpm.sha256) | 65 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.rpm.sha512) | 129 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.tar.xz) | 3.1 MiB | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.b3) | 65 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.sha256) | 65 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.sha512) | 129 B | `native/linux/x86/musl` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb) | 2.8 MiB | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.b3) | 65 B | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.sha256) | 65 B | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.sha512) | 129 B | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm) | 3.2 MiB | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.b3) | 65 B | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.sha256) | 65 B | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.sha512) | 129 B | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz) | 2.8 MiB | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.b3) | 65 B | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.sha256) | 65 B | `other` |
+| [watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.sha512) | 129 B | `other` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb) | 2.9 MiB | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.b3) | 65 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.sha256) | 65 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.sha512) | 129 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm) | 3.2 MiB | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.b3) | 65 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.sha256) | 65 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.sha512) | 129 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz) | 2.9 MiB | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.b3) | 65 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.sha256) | 65 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.sha512) | 129 B | `native/linux/riscv64/glibc` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.deb) | 2.8 MiB | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.deb.b3) | 65 B | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.deb.sha256) | 65 B | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.deb.sha512) | 129 B | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.rpm) | 3.2 MiB | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.b3) | 65 B | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.sha256) | 65 B | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.sha512) | 129 B | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz) | 2.8 MiB | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.b3) | 65 B | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.sha256) | 65 B | `other` |
+| [watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.sha512) | 129 B | `other` |
+| [watchexec-2.9.1-x86_64-apple-darwin.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz) | 2.6 MiB | `native/darwin/x64` |
+| [watchexec-2.9.1-x86_64-apple-darwin.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz.b3) | 65 B | `native/darwin/x64` |
+| [watchexec-2.9.1-x86_64-apple-darwin.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz.sha256) | 65 B | `native/darwin/x64` |
+| [watchexec-2.9.1-x86_64-apple-darwin.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz.sha512) | 129 B | `native/darwin/x64` |
+| [watchexec-2.9.1-x86_64-pc-windows-msvc.zip](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip) | 3.8 MiB | `native/win/x64` |
+| [watchexec-2.9.1-x86_64-pc-windows-msvc.zip.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip.b3) | 65 B | `native/win/x64` |
+| [watchexec-2.9.1-x86_64-pc-windows-msvc.zip.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip.sha256) | 65 B | `native/win/x64` |
+| [watchexec-2.9.1-x86_64-pc-windows-msvc.zip.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip.sha512) | 129 B | `native/win/x64` |
+| [watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz) | 2.8 MiB | `other` |
+| [watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.b3) | 65 B | `other` |
+| [watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.sha256) | 65 B | `other` |
+| [watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.sha512) | 129 B | `other` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.deb) | 2.9 MiB | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.b3) | 65 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.sha256) | 65 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.sha512) | 129 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm) | 3.1 MiB | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.b3) | 65 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.sha256) | 65 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.sha512) | 129 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz) | 2.9 MiB | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.b3) | 65 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.sha256) | 65 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.sha512) | 129 B | `native/linux/x64/glibc` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.deb](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.deb) | 3.1 MiB | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.deb.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.deb.b3) | 65 B | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.deb.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.deb.sha256) | 65 B | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.deb.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.deb.sha512) | 129 B | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.rpm](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.rpm) | 3.3 MiB | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.b3) | 65 B | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.sha256) | 65 B | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.sha512) | 129 B | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz) | 3.0 MiB | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.b3](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.b3) | 65 B | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha256) | 65 B | `native/linux/x64/musl` |
+| [watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha512) | 129 B | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -73,4 +211,4 @@ Install metadata for watchexec lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:21:15Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:36:02Z._
