@@ -48,22 +48,22 @@ x install watchexec
 
 ## 流行度
 
-- **Star**: 7,413 · **Fork**: 231 · **开放 issue**: 374 · **贡献者**: 103
+- **Star**: 7,415 · **Fork**: 232 · **开放 issue**: 374 · **贡献者**: 103
 
 ## 累计统计
 
-- **发布数**: 122 · **已合并 PR**: 427 · **开放 PR**: 10 · **已关闭 issue**: 348 · **开放 issue**: 26 · **提交数**: 1835
+- **发布数**: 122 · **已合并 PR**: 427 · **开放 PR**: 11 · **已关闭 issue**: 348 · **开放 issue**: 26 · **提交数**: 1835
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 22 | 10 | 2 | 0 | 44 |
-| last60d | 2026-10-16 | 2 | 29 | 10 | 3 | 0 | 54 |
-| 90d | 2026-09-16 | 4 | 48 | 10 | 5 | 0 | 97 |
-| last180d | 2026-06-18 | 10 | 95 | 10 | 8 | 3 | 192 |
-| 360d | 2025-12-20 | 17 | 115 | 10 | 14 | 5 | 246 |
-| last720d | 2024-12-25 | 20 | 135 | 10 | 43 | 6 | 451 |
+| 30d | 2026-11-16 | 2 | 22 | 11 | 2 | 0 | 44 |
+| last60d | 2026-10-17 | 2 | 27 | 11 | 3 | 0 | 54 |
+| 90d | 2026-09-17 | 4 | 48 | 11 | 5 | 0 | 97 |
+| last180d | 2026-06-19 | 10 | 95 | 11 | 8 | 3 | 192 |
+| 360d | 2025-12-21 | 17 | 115 | 11 | 14 | 5 | 246 |
+| last720d | 2024-12-26 | 20 | 135 | 11 | 43 | 6 | 451 |
 
 ## Release 资产
 
@@ -202,19 +202,6 @@ x install watchexec
 | [watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha256) | 65 B | `native/linux/x64/musl` |
 | [watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha512) | 129 B | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/watchexec) 上共有 **90** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**63** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.9.1` | ✅ latest |
-| Homebrew | `2.9.1` | ✅ latest |
-| Nix unstable | `2.5.1` | ⚠️ outdated |
-| Void | `2.8.0` | ⚠️ outdated |
-| Alpine edge | `2.8.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.8.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 watchexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `watchexec` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -224,4 +211,4 @@ watchexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:35:19Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T11:49:20Z._
