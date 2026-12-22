@@ -1,16 +1,3 @@
-- repo: alpine_3_21
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec-zsh-completion
-  visiblename: watchexec-zsh-completion
-  version: 2.2.0
-  origversion: 2.2.0-r0
-  status: outdated
-  summary: Zsh completions for watchexec
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
 - repo: gentoo_ovl_guru
   srcname: app-misc/watchexec
   visiblename: app-misc/watchexec
@@ -32,123 +19,29 @@
     - WTFPL-2
   categories:
     - app-misc
-- repo: alpine_3_19
-  subrepo: community
+- repo: scoop
+  subrepo: main
+  binname: watchexec
+  visiblename: watchexec
+  version: 2.9.1
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
+- repo: solus
   srcname: watchexec
   binname: watchexec
   visiblename: watchexec
-  version: 1.23.0
-  origversion: 1.23.0-r1
+  version: 2.8.0
+  origversion: null
   status: outdated
-  summary: Executes commands in response to file modifications
+  summary: Executes commands in response to file modifications.
   maintainers:
-    - cielesti@protonmail.com
+    - alfi@getsol.us
   licenses:
     - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec-bash-completion
-  visiblename: watchexec-bash-completion
-  version: 1.23.0
-  origversion: 1.23.0-r1
-  status: outdated
-  summary: Bash completions for watchexec
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec-doc
-  visiblename: watchexec-doc
-  version: 1.23.0
-  origversion: 1.23.0-r1
-  status: outdated
-  summary: Executes commands in response to file modifications (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec-fish-completion
-  visiblename: watchexec-fish-completion
-  version: 1.23.0
-  origversion: 1.23.0-r1
-  status: outdated
-  summary: Fish completions for watchexec
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec-zsh-completion
-  visiblename: watchexec-zsh-completion
-  version: 1.23.0
-  origversion: 1.23.0-r1
-  status: outdated
-  summary: Zsh completions for watchexec
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec
-  visiblename: watchexec
-  version: 2.1.1
-  origversion: 2.1.1-r0
-  status: outdated
-  summary: Executes commands in response to file modifications
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec-bash-completion
-  visiblename: watchexec-bash-completion
-  version: 2.1.1
-  origversion: 2.1.1-r0
-  status: outdated
-  summary: Bash completions for watchexec
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec-doc
-  visiblename: watchexec-doc
-  version: 2.1.1
-  origversion: 2.1.1-r0
-  status: outdated
-  summary: Executes commands in response to file modifications (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: watchexec
-  binname: watchexec-fish-completion
-  visiblename: watchexec-fish-completion
-  version: 2.1.1
-  origversion: 2.1.1-r0
-  status: outdated
-  summary: Fish completions for watchexec
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
+  categories:
+    - system.utils
 - repo: gentoo_ovl_guru
   srcname: app-misc/watchexec
   visiblename: app-misc/watchexec
@@ -171,6 +64,123 @@
     - ZLIB
   categories:
     - app-misc
+- repo: alpine_3_19
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec
+  visiblename: watchexec
+  version: 1.23.0
+  origversion: 1.23.0-r1
+  status: outdated
+  summary: Executes commands in response to file modifications
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec-bash-completion
+  visiblename: watchexec-bash-completion
+  version: 1.23.0
+  origversion: 1.23.0-r1
+  status: outdated
+  summary: Bash completions for watchexec
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec-doc
+  visiblename: watchexec-doc
+  version: 1.23.0
+  origversion: 1.23.0-r1
+  status: outdated
+  summary: Executes commands in response to file modifications (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec-fish-completion
+  visiblename: watchexec-fish-completion
+  version: 1.23.0
+  origversion: 1.23.0-r1
+  status: outdated
+  summary: Fish completions for watchexec
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec-zsh-completion
+  visiblename: watchexec-zsh-completion
+  version: 1.23.0
+  origversion: 1.23.0-r1
+  status: outdated
+  summary: Zsh completions for watchexec
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec
+  visiblename: watchexec
+  version: 2.1.1
+  origversion: 2.1.1-r0
+  status: outdated
+  summary: Executes commands in response to file modifications
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec-bash-completion
+  visiblename: watchexec-bash-completion
+  version: 2.1.1
+  origversion: 2.1.1-r0
+  status: outdated
+  summary: Bash completions for watchexec
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec-doc
+  visiblename: watchexec-doc
+  version: 2.1.1
+  origversion: 2.1.1-r0
+  status: outdated
+  summary: Executes commands in response to file modifications (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec-fish-completion
+  visiblename: watchexec-fish-completion
+  version: 2.1.1
+  origversion: 2.1.1-r0
+  status: outdated
+  summary: Fish completions for watchexec
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_20
   subrepo: community
   srcname: watchexec
@@ -232,6 +242,19 @@
   origversion: 2.2.0-r0
   status: outdated
   summary: Fish completions for watchexec
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: watchexec
+  binname: watchexec-zsh-completion
+  visiblename: watchexec-zsh-completion
+  version: 2.2.0
+  origversion: 2.2.0-r0
+  status: outdated
+  summary: Zsh completions for watchexec
   maintainers:
     - cielesti@protonmail.com
   licenses:
@@ -606,9 +629,9 @@
     - watchexec
     - watchexec-debuginfo
   visiblename: watchexec
-  version: 2.9.0
-  origversion: 2.9.0-alt1
-  status: outdated
+  version: 2.9.1
+  origversion: 2.9.1-alt1
+  status: newest
   summary: Executes commands in response to file modifications
   maintainers:
     - obirvalger@altlinux.org
@@ -643,9 +666,9 @@
   srcname: watchexec
   binname: watchexec
   visiblename: watchexec
-  version: 2.8.0
+  version: 2.9.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Execute commands in response to file modifications.
 - repo: chocolatey
   binname: watchexec
@@ -1029,9 +1052,9 @@
   srcname: watchexec
   binname: watchexec
   visiblename: watchexec
-  version: 2.8.0
-  origversion: 2.8.0-1
-  status: outdated
+  version: 2.9.1
+  origversion: 2.9.1-1
+  status: newest
   summary: Executes commands in response to file modifications
   licenses:
     - Apache-2.0
@@ -1040,9 +1063,9 @@
   srcname: watchexec
   binname: watchexec
   visiblename: watchexec
-  version: 2.8.0
-  origversion: 2.8.0-1
-  status: outdated
+  version: 2.9.1
+  origversion: 2.9.1-1
+  status: newest
   summary: Executes commands in response to file modifications
   licenses:
     - Apache-2.0
@@ -1177,7 +1200,7 @@
     - watchexec-debugsource
   visiblename: watchexec
   version: 2.8.0
-  origversion: 2.8.0-1.1
+  origversion: 2.8.0-1.2
   status: outdated
   summary: Watches a path and runs a command whenever it detects modifications.
   licenses:
@@ -1194,29 +1217,6 @@
   summary: Executes commands in response to file modifications
   maintainers:
     - andrew@raindev.io
-- repo: scoop
-  subrepo: main
-  binname: watchexec
-  visiblename: watchexec
-  version: 2.9.1
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
-- repo: solus
-  srcname: watchexec
-  binname: watchexec
-  visiblename: watchexec
-  version: 2.8.0
-  origversion: null
-  status: outdated
-  summary: Executes commands in response to file modifications.
-  maintainers:
-    - alfi@getsol.us
-  licenses:
-    - Apache-2.0
-  categories:
-    - system.utils
 - repo: solus
   srcname: watchexec
   binname: watchexec-dbginfo
