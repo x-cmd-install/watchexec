@@ -14,15 +14,15 @@ x install watchexec
 
 ## Code insight
 
-Total: **25,962** lines of code across **155** files in the top 5 languages.
+Total: **26,395** lines of code across **158** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 24,232 | 517 | 3,259 | 116 |
+| Rust | 24,648 | 535 | 3,296 | 118 |
 | Toml | 809 | 18 | 166 | 18 |
 | Svg | 307 | 0 | 0 | 1 |
+| Sh | 265 | 24 | 51 | 13 |
 | Json | 248 | 0 | 0 | 8 |
-| Sh | 248 | 21 | 47 | 12 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.9.1` (2026-12-12)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-28
 - **Assets in release**: 132
 
 ## Popularity
 
-- **Stars**: 7,439 · **Forks**: 236 · **Open issues**: 376 · **Contributors**: 103
+- **Stars**: 7,438 · **Forks**: 236 · **Open issues**: 377 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 428 · **Open PRs**: 18 · **Closed issues**: 349 · **Open issues**: 27 · **Commits**: 1839
+- **Releases**: 122 · **Merged PRs**: 438 · **Open PRs**: 10 · **Closed issues**: 350 · **Open issues**: 27 · **Commits**: 1870
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 21 | 18 | 2 | 1 | 46 |
-| last60d | 2026-10-28 | 2 | 25 | 18 | 3 | 1 | 55 |
-| 90d | 2026-09-28 | 4 | 45 | 18 | 6 | 1 | 98 |
-| last180d | 2026-06-30 | 10 | 96 | 18 | 9 | 4 | 194 |
-| 360d | 2026-01-01 | 17 | 115 | 18 | 15 | 6 | 248 |
-| last720d | 2025-01-06 | 20 | 136 | 18 | 44 | 7 | 452 |
+| 30d | 2026-11-28 | 2 | 31 | 10 | 2 | 2 | 58 |
+| last60d | 2026-10-29 | 2 | 35 | 10 | 3 | 2 | 69 |
+| 90d | 2026-09-29 | 4 | 53 | 10 | 6 | 2 | 97 |
+| last180d | 2026-07-01 | 10 | 106 | 10 | 9 | 5 | 212 |
+| 360d | 2026-01-02 | 17 | 125 | 10 | 16 | 6 | 266 |
+| last720d | 2025-01-07 | 20 | 146 | 10 | 45 | 7 | 483 |
 
 ## Release assets
 
@@ -202,6 +202,19 @@ Lowest-scoring checks:
 | [watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha256) | 65 B | `native/linux/x64/musl` |
 | [watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha512](https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha512) | 129 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **91** distros on [repology.org](https://repology.org/project/watchexec). **15** are ✅ on the latest upstream release, **59** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.9.1` | ✅ latest |
+| Homebrew | `2.9.1` | ✅ latest |
+| Nix unstable | `2.5.1` | ⚠️ outdated |
+| Void | `2.8.0` | ⚠️ outdated |
+| Alpine edge | `2.8.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.8.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for watchexec lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `watchexec` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -211,4 +224,4 @@ Install metadata for watchexec lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:33:40Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:05:27Z._
