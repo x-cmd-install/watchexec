@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3651,
       "digest": "sha256:15aa4952912ce24670b120369afe0080841f73afa2039f73e598e08d54365b65",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/B3SUMS"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8890,
       "digest": "sha256:f23a0c423a455a0e9d652fc801d5b22897d9023525200af69a08f7445bf20d51",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/dist-manifest.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3651,
       "digest": "sha256:5cbe055d1e05d4041c81b95e2fa615ae5ee383d38bbd38e54096cdb4f8404082",
-      "download_count": 67,
+      "download_count": 131,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/SHA256SUMS"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5699,
       "digest": "sha256:d9ed1eecbc37d257042f02adc8e6491f1bf2bb6f3718fba42e0153ce40cb4508",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/SHA512SUMS"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2293740,
       "digest": "sha256:c04a738dea9c9e622a894063a57dcf2a244af74fc4be783d447385902e5751b3",
-      "download_count": 83,
+      "download_count": 211,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:37Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:fe504a4ad3116b43b3a379b457b6dfbf85dc1c607fc9ce2bec38ac0c2f64e953",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz.b3"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d1791fcf132d337be86cec8c1d8361841f8f06a7f29eac2153e514e18354f031",
-      "download_count": 5,
+      "download_count": 14,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:2077c7e4da7aad61b5de23802385457f17c66f96e2fce6cfbca956ff82107ac8",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz.sha512"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3673896,
       "digest": "sha256:6d38d34b0359a1a313c2227f0a999216ff5a34c670cb537b164e21fc492a8e71",
-      "download_count": 31,
+      "download_count": 48,
       "created_at": "2026-12-28T07:37:41Z",
       "updated_at": "2026-12-28T07:37:42Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d2d54aa59279bd41f9c76ac72f9099e26f91af32ec0ca717b0608dd26e8a3f3d",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip.b3"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:a24ccb3eca356d033462665bfbda9b036c58226b81417587ebfff1f969513f6a",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:69d2bd6254109dc8972926d80dabf2726ddc42726f3be5ee72ad2a4ac9b5f681",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip.sha512"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 2668036,
       "digest": "sha256:401fce88f398c0feab22d9ae8a1109e6654e644a2abf6875c39f2642e1bcdb70",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:37Z",
       "updated_at": "2026-12-28T07:37:38Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.deb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:06a05975c408fc0c87ff1baf37353a1b29c7d608d270047752168aa61c0394c3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.b3"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:1d2ecc6664e0349e822ae8cfaf395822ba838a903327c2ac5a5629007dabf1d3",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:0beda45b54d71e1914c30ad9f07a3671af5bbafa6dbd834b5628bf61a755410a",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.sha512"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 3087470,
       "digest": "sha256:6d9d71ec6d99883fab064c62f94c72b9e028dd4958d37b1b7c16a885506a38a3",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:39Z",
       "updated_at": "2026-12-28T07:37:42Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:e9729a09469ba61a6d8bac22e8388189b070f4708f34a491786a22eb2d689c54",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.b3"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:ea1ec2445e29d78193dd3aa50740b83a4445ff89ab0e1c8673579d5052fa3263",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:ff75c56ff5178b4e14928401d4ac9884a978f3b1d733534e8c914409ee3436a4",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.sha512"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 2656216,
       "digest": "sha256:3d58ded3387bbb4e3a2b2527f8bf77b07a2b49e63195048085ad7b59ba8010ee",
-      "download_count": 22,
+      "download_count": 54,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:6a5c7fc31959181d2c2d50a463cf01f9530265208763ba79ba70de4e213e7954",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.b3"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:e1c1168580a9791de4a3f240e4267bbebedc50c39ed5b143cc2795ec5c437c09",
-      "download_count": 4,
+      "download_count": 12,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:86921145d4f3aafaf6b23ba7e6757bab43953471a0f7de4e451c13700699349a",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.sha512"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2842580,
       "digest": "sha256:93d205a566738d0f839e2efb777553c44c2d642fb3aef348a26c4e341c7f4d5a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:38Z",
       "updated_at": "2026-12-28T07:37:38Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.deb"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:1c10807bdab759aae5e015a5441ed7967d2adcce8f5ea4e1d24d4ba068cffcdf",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.deb.b3"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:6399392f7e67b0c64c5f624b89f0ed270917a65621d354b2964cb819889ae213",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.deb.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:e9d5ce03367a8976e031689085d74f4e1896d27f0a6a457cd9b07ab8c972c61d",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.deb.sha512"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 3281022,
       "digest": "sha256:dd3be254babceb8791d86f00a1045ea42f3c39183ac75400f76f0c36ba00b524",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:39Z",
       "updated_at": "2026-12-28T07:37:45Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.rpm"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:292af77704f2525b262b078ab857aec5926615061bab37e507d877c9a9580712",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.b3"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:bf7dc2a1700d80c09be6b2c6964a13e92030d974fd0105094ef6da1d63afba58",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.sha256"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:c6fdbd783838f5ebe4a88b95210287d40a2abded99b8282e02ad428020569f31",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.sha512"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 2831168,
       "digest": "sha256:ccf74e143802bb4a173d2c2a0b47e8ea1acea6759639c7f76c0fd0424099b0f7",
-      "download_count": 50,
+      "download_count": 91,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:40Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:0a37f51ca61492f9211fc9e1f32e690d8dab358e824dcf7c4eebad6641801c24",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.b3"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:b08208f41d3b38c6b7bcbdfdf9d1f1338cb95575dd335d634e20e8efedf101c7",
-      "download_count": 4,
+      "download_count": 12,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.sha256"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:b61e903fef464f52d638e03f8ac02abaf6b5e6bfc38defb2172da0b39cde4c5e",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.sha512"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 2763060,
       "digest": "sha256:f4c45f17429b9d9b728b160844b4e239f8411434b3e10642e6fa6400dc87cc88",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:38Z",
       "updated_at": "2026-12-28T07:37:39Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:aeb77fa7a096fea29daac98e136feb0e68e0656b4ed809d6d40029e362b3ef1f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.b3"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:bab6ea33c6a09598694365c8f9be5aae496506f61a7c9d5845ccb4d4f4c98116",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.sha256"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:70ffaf5b17a8c62fc53b484cb0ac5829dc93bf33d72a5f30a2ffc84f47642c02",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.sha512"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 3219242,
       "digest": "sha256:0a4dee87e0a00be9473a85a80db1ec4753a95f6d6ee569584a757a534407cf6c",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:40Z",
       "updated_at": "2026-12-28T07:37:40Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:a148a4396c1664175ab54bc3e4729839f49eaea2a72e2fc8c2a86471db16a27e",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.b3"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:4de301b14e502c4d4c5471f14a5410cbed6c6dc4f01c60e6e8a30aef8491291e",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.sha256"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:4b3c07a4f6642c3edf490994df8a4ff948a69bfb0e912e0593420aa924e9b2b3",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.sha512"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 2749412,
       "digest": "sha256:26957d89a251ccea43bcc4bd499f86f06d7caef31ca0c9cf3e7c312cc040795a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:e9b9b5048a93e327723be6a87270d97d19302ef610bca4bf465c91bbd219ec02",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.b3"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:465b3c3a96408f05a6d3a47c851251e71e99ca94c39db90af5223520cbce53fa",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.sha256"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:723b641f5430e4e484c0b7ffe317514b3c995f6e8a055f37d243cbbbd06a2b7b",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.sha512"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 3393488,
       "digest": "sha256:adad23e84896b81b5a5574cb1ededc4fb7afd2010cce52f8b8fcd8561e33d3b9",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:38Z",
       "updated_at": "2026-12-28T07:37:39Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.deb"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:154ad59c7269e3831d5bfb9e1832e61f471625fe7994acbba9c6f64b6cafae0e",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.deb.b3"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:60042dcfbcf2937710c7140373ae0a1b917bf8646f6b338402065005ff8ad4ab",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.deb.sha256"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:a9282576917f80b19b9c3dc112bd2b11fa5e7d712e797da7c7b1a6d1958ac2a6",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.deb.sha512"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 3644199,
       "digest": "sha256:7bc967daa132a15d746f1b4fa662b088c0e6b1dc9e5db355485a763273209b53",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:40Z",
       "updated_at": "2026-12-28T07:37:41Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.rpm"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:269d97fbc55f7889cdacd706b444fd2ee6a7ef94b9d786ea9b49d1622333a963",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.rpm.b3"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:bcb1d0957d362c866f7de6d24b32b6d92e82d9e3d131b36b66306083b01a0f64",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.rpm.sha256"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:f87d638ed652aceabbc15e14c25a2dfc7ec5a961d0f5db75feb9c832cd245330",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.rpm.sha512"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 3381712,
       "digest": "sha256:ae61757718df62806e8a88c0486d7eb8ed76b2fd4e7598dcdb129081cf0201bc",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.tar.xz"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:afc35cd876f2da5ed6ecb1caa4a3afbeea720704d0bdc0e7ed60f060325cd613",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.b3"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:62437ef932cea7e7c5df5632afee6270025b5f3fb266115143283fa84464c558",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.sha256"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:c56ee9ca4551553c538f07ea593eb99ea2276c196623a1376efeae42aa0a06ce",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.sha512"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 2941592,
       "digest": "sha256:ee8a6ae1a6a3af701826ebeea26092518555a8d2cd75569d2a86f587b7467b93",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:38Z",
       "updated_at": "2026-12-28T07:37:39Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:af42884bcc868a2c5887bfe88ae42274aa46b6dc27a48903754bdbbebd37ddcb",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.b3"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:65cacd83e5a7834b639a22076cd2d906064ff450701bba27279e7ed5b9b12dc3",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.sha256"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:0af738d7b63e91d17d139469b8a8467eeb9ff037bab6c4869aa668f59a2f031f",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.sha512"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 3392842,
       "digest": "sha256:629c6ae801598f63a1b6af1b27ae3574826513646799c922167fbdf53de2e0a0",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:40Z",
       "updated_at": "2026-12-28T07:37:41Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:c048de09e66037df72843b90987254365dcedd11c6ab56607e33c0cfcbe25330",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.b3"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:8f0d425f6f83ec09ac71ea71fb35455406e2484df33e1d2de9103620b35fbd13",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.sha256"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:7bbbe8c7f54e0820a85e1077fb57113ab6d9cd3055ebf1ac0c84ebca1afc0b14",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.sha512"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 2919788,
       "digest": "sha256:73470629785721ee031df5c241574073c1be978d6298a7b6371eeb01d00ede02",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:c9a486567de7e1ed82ad4700739ec8d6d7c52d6736beb13efd34d9e56bcf5fed",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.b3"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:0265ac4bc649f545c5c469202e0466c251287730850c94ad54346f35990c5175",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.sha256"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:457d05a2a960a6d2c6a4671a82d1fd0fba4de85b967c860a02051ea0ca38953f",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.sha512"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 3027564,
       "digest": "sha256:65f599a47eb3d550d9f1cf9ab3479e80793f3f0a832ea2303d5ce5ee7e84a41b",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:38Z",
       "updated_at": "2026-12-28T07:37:39Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:b78e0f05fc1b113455bf9390ded79f0332b5d49dfefeb165a8ac81a8f90e27aa",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.b3"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d3655b377ef61b467dcfef853cf7a09f9e6602c65ee2c397b851080acd5d7bbb",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.sha256"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:225aab126309e35593d377e001c33e9ba82a63741ed9bef4634a2b9747049598",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.sha512"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 3320404,
       "digest": "sha256:da7ce1fa9731b064532ad1bc539756ef0b5f4c72fcbfd689bb8f3ac6bd5bafde",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:40Z",
       "updated_at": "2026-12-28T07:37:41Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:fedf7d1bdac82d82d17c88c588b60a5074337045ccd0300a787a526b059fe7f0",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.b3"
@@ -2875,7 +2875,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:dcc299c1113291034d688d28a3cd8d93453e8b4ff85b87f614c5d0f58eee4e7d",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.sha256"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:d8604333a49ba06bad9f9b09784151cbe6696c560e744f6887552e901cf3d261",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.sha512"
@@ -2947,7 +2947,7 @@
       "state": "uploaded",
       "size": 3013104,
       "digest": "sha256:fbb524dd68b433ee693de41238462be9b62e3237caa8b00797ac04ad9410dd72",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:40Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d6bef1d88dbdc21a32f4eff07596ca99f0ccf0f82437ad0e7a76ea73c6a80fc2",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.b3"
@@ -3019,7 +3019,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:97407e1bcb723b7d22012c4eb4378e348748917feb92ad96d23180c367f8d596",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.sha256"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:98dcc7e93a3105e8db6f31d3d9403fcef225e43b50ad68ff45e928e6fb3d7009",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.sha512"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 2984272,
       "digest": "sha256:e4d37e290424571f40ee95f0afefe8db61b4f17f91d59dffe01a6f5eae1fea9a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:38Z",
       "updated_at": "2026-12-28T07:37:39Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.deb"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:6a729817febc8bba3bc162190a8cc15ca69a525030ba5b9749111c6be4a59ce3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.deb.b3"
@@ -3163,7 +3163,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:1dac47840c42cb1d954a8a9539faf26d9db694585da72d9d0a13039776f54269",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.deb.sha256"
@@ -3199,7 +3199,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:96ab6e68e8a06c2d8c2f99d1c832892dac7f85e6b7ec218f4e200aa16abe0c69",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.deb.sha512"
@@ -3235,7 +3235,7 @@
       "state": "uploaded",
       "size": 3385983,
       "digest": "sha256:0f7e5acce759ce61baa5b56896d5f7d6ec7f1dc404ad8151ea3b6224f9b27eaf",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:40Z",
       "updated_at": "2026-12-28T07:37:41Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.rpm"
@@ -3271,7 +3271,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:00aff2e9e2b411db724a1ce1828a41151545a39fe9028bb5487a7c8688e83cfa",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.b3"
@@ -3307,7 +3307,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d97fb66503c7ae42f67e6602d8a7abc97ba1af3a5bd958815fefb504e30fcdbb",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.sha256"
@@ -3343,7 +3343,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:9332d73b3df1e43bc61ed0636990f62dbad85f7bf46ec5765f81d750374c9eaf",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.sha512"
@@ -3379,7 +3379,7 @@
       "state": "uploaded",
       "size": 2975480,
       "digest": "sha256:6c2d270585f434274c5a828714b667bfee1a3c230e9b00dae9a7dee13e41fbaf",
-      "download_count": 1,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:37Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz"
@@ -3415,7 +3415,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:863c62f2e02ab2cd9865a441bb7b23ae92fe7914ac5e2c760225e6b150acc5b1",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.b3"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:a451d9def0d54b0ea28999e01b62a1db78d524a8a17943071c4b7cee3b5fabc9",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.sha256"
@@ -3487,7 +3487,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:573e0e914482f5ecc4b380b8b45f26b0e5ff75664f239c9da00958a442ba2ee4",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.sha512"
@@ -3523,7 +3523,7 @@
       "state": "uploaded",
       "size": 2675188,
       "digest": "sha256:a84cc6d836958e231b79d62b3cfecb9d8d84661fb2fb00d718e2ee2513553cfa",
-      "download_count": 29,
+      "download_count": 50,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:37Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:8c274897bd719bf9e75309c5ec38f11dc1f91f25c550f9eb0fd6cb4cd6cff1fd",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz.b3"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:18af5cac57edbdd252fa5b5fd4230b7cc80b8772b77d59a6fab6d435e4875b01",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz.sha256"
@@ -3631,7 +3631,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:97a0361c55418fc6fdd958bd0d6bffab15ceed356bcc1be59fc4dd19a569c9d2",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz.sha512"
@@ -3667,7 +3667,7 @@
       "state": "uploaded",
       "size": 3986150,
       "digest": "sha256:a76a5823c06197e0703d4f72e912e20e77ddff8968b9a9cb26c16dff4679c3aa",
-      "download_count": 218,
+      "download_count": 361,
       "created_at": "2026-12-28T07:37:41Z",
       "updated_at": "2026-12-28T07:37:47Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip"
@@ -3703,7 +3703,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:810f991077f576402105279b04ec66f72d000ef017ffe11fa49763fd4ac8e82f",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip.b3"
@@ -3739,7 +3739,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:9adf5d021ac80ea89a9362a210d8768684f8c6b48b3ed40f2481b8c284449041",
-      "download_count": 10,
+      "download_count": 18,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip.sha256"
@@ -3775,7 +3775,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:ca9a42b9d6e468992ff209b789aaabacafd412dbb6ed37dd6f09e6627b918fa0",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip.sha512"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 2975352,
       "digest": "sha256:780f1d1ee67405921b86c3f36a6bb6d6d5dfb13599393f45076466e47b28f996",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:37Z",
       "updated_at": "2026-12-28T07:37:38Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz"
@@ -3847,7 +3847,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d6d570795d52f8040717b773cc4ab0db18f662be88cc4c014f794d6fc9b51294",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.b3"
@@ -3883,7 +3883,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:fcdeb68d59d57e52555a52aaf649abbc69669c916faff1dca57204f48b2f6a56",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.sha256"
@@ -3919,7 +3919,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:3d5e5ee49c06169c7203856d748b636a81c2dcb466afafa9e4c4c4fcb5e27d3c",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.sha512"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 3074260,
       "digest": "sha256:2a6a8b4c07d83e146c16e0816956792bbf986e15ce75644f3c8b5226a1c28b92",
-      "download_count": 29,
+      "download_count": 45,
       "created_at": "2026-12-28T07:37:39Z",
       "updated_at": "2026-12-28T07:37:40Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.deb"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:b33fd21a99a4088e82fe41e55c68e5d6b50c6e0532217b9884084a52844e6542",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.b3"
@@ -4027,7 +4027,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:043f1c43fc0692af69e22fca11a7f5372438f2d9e2ae9f91a0c7ca1da160513d",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.sha256"
@@ -4063,7 +4063,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:1246e9e28bde818b057531ee3ae0aac2e686beb9a89425ced003d6df25968c41",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.sha512"
@@ -4099,7 +4099,7 @@
       "state": "uploaded",
       "size": 3310896,
       "digest": "sha256:9f5639b49a1f11d21a1108fbeaa15b09d26fc6aa5684f4448b0fff77c27c7bfc",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-28T07:37:41Z",
       "updated_at": "2026-12-28T07:37:42Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm"
@@ -4135,7 +4135,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:6b193eb3961909390168de4536d6b0b4f875a9a7b2334e33b46a849b4e9b67df",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.b3"
@@ -4171,7 +4171,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:9b1967b319003f2ca6d12a6cf48b1897a843ba139f2a64dc564dc8a94f0f7136",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.sha256"
@@ -4207,7 +4207,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:98f88b55170ebb850a56c94711239ac411d2211727f045f203d083fd7b0e4e24",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:37Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.sha512"
@@ -4243,7 +4243,7 @@
       "state": "uploaded",
       "size": 3069596,
       "digest": "sha256:a7d2603f52c09da6ab3acc915e5b4e6cb1da645cb09ef4d7c128025966888ed7",
-      "download_count": 1596,
+      "download_count": 3468,
       "created_at": "2026-12-28T07:37:37Z",
       "updated_at": "2026-12-28T07:37:38Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz"
@@ -4279,7 +4279,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:f2d94ad11c730f5dff5cec73ff03124b9858d029798bf8d7827581a51ad7395f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.b3"
@@ -4315,7 +4315,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:8d4ba4a69965410787d07f11bb012c541ae89ece720b46a191e0c3f7585a1700",
-      "download_count": 10,
+      "download_count": 17,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.sha256"
@@ -4351,7 +4351,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:2805da9f0ad31618ecc087577f055e181c83d6d5951b6a30f04c386fc155aa33",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:37Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.sha512"
@@ -4387,7 +4387,7 @@
       "state": "uploaded",
       "size": 3331664,
       "digest": "sha256:2e32216fed35a601c9139880bbeef94f6ffc5f96033f58d285385855f40240c0",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-28T07:37:39Z",
       "updated_at": "2026-12-28T07:37:40Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.deb"
@@ -4423,7 +4423,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:15e33b7add7f830c975b3814acf339d566c82568593ee1bec3c5b10429362684",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.deb.b3"
@@ -4459,7 +4459,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:90e6ac77c480c1ff53fb38513b3242426508298a85f20ac08bd19bfff9bc9c7e",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.deb.sha256"
@@ -4495,7 +4495,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:b18f1c1f73837b2497ea04f6788b14a7e94eedf04f9ddc512ca8580d40529aab",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.deb.sha512"
@@ -4531,7 +4531,7 @@
       "state": "uploaded",
       "size": 3565988,
       "digest": "sha256:81af6af0d34f0f8dadb1b003deb80896161c501c84df9300bb45f11f1a9de2e0",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:41Z",
       "updated_at": "2026-12-28T07:37:42Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.rpm"
@@ -4567,7 +4567,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:aba5f878702a15f20337df6ffa0be0576a03aee4d6b5381dbfa070d1025b5393",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-28T07:37:35Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.b3"
@@ -4603,7 +4603,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:aa311e78675fdce7cda63a2193f17e454979f2db0ac65041f081e9fbde78d57e",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.sha256"
@@ -4639,7 +4639,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:cc8337e59dda2192ea5edf3e051bf7e2c61e43681f98f7bffd999e34fcab3bbf",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:37Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.sha512"
@@ -4675,7 +4675,7 @@
       "state": "uploaded",
       "size": 3310628,
       "digest": "sha256:95e205632a14ba97ed60b5de5079c1ff7234d902c5da8e9e64455d08b7490764",
-      "download_count": 114,
+      "download_count": 288,
       "created_at": "2026-12-28T07:37:37Z",
       "updated_at": "2026-12-28T07:37:38Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz"
@@ -4711,7 +4711,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:e81b621e0b79e681a16b211601d5b04ca742c7782ad02ed87980d184ddd875fd",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.b3"
@@ -4747,7 +4747,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:23d22117b94775c6f95fc26071084aa6fb8458a0a7b19c6851e04bde4834eb4b",
-      "download_count": 8,
+      "download_count": 13,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:37Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.sha256"
@@ -4783,7 +4783,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:08d126675ae55235670830c1819b3fb2c5fa0b599c8d5ea43adf9bd2e073f996",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-28T07:37:36Z",
       "updated_at": "2026-12-28T07:37:36Z",
       "browser_download_url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.sha512"
