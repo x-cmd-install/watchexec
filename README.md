@@ -14,12 +14,12 @@ x install watchexec
 
 ## Code insight
 
-Total: **28,483** lines of code across **160** files in the top 5 languages.
+Total: **30,113** lines of code across **167** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 26,736 | 596 | 3,512 | 120 |
-| Toml | 809 | 18 | 166 | 18 |
+| Rust | 28,365 | 645 | 3,639 | 127 |
+| Toml | 810 | 18 | 166 | 18 |
 | Svg | 307 | 0 | 0 | 1 |
 | Sh | 265 | 24 | 51 | 13 |
 | Json | 248 | 0 | 0 | 8 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.10.0` (2026-12-28)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 132
 
 ## Popularity
 
-- **Stars**: 7,444 · **Forks**: 238 · **Open issues**: 377 · **Contributors**: 111
+- **Stars**: 7,446 · **Forks**: 238 · **Open issues**: 377 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 459 · **Open PRs**: 2 · **Closed issues**: 352 · **Open issues**: 25 · **Commits**: 1933
+- **Releases**: 123 · **Merged PRs**: 464 · **Open PRs**: 2 · **Closed issues**: 357 · **Open issues**: 20 · **Commits**: 1949
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 51 | 2 | 2 | 2 | 95 |
-| last60d | 2026-10-31 | 3 | 55 | 2 | 3 | 2 | 106 |
-| 90d | 2026-10-01 | 5 | 74 | 2 | 5 | 2 | 134 |
-| last180d | 2026-07-03 | 11 | 127 | 2 | 10 | 4 | 249 |
-| 360d | 2026-01-04 | 18 | 146 | 2 | 17 | 5 | 303 |
-| last720d | 2025-01-09 | 21 | 167 | 2 | 46 | 6 | 546 |
+| 30d | 2026-12-01 | 3 | 56 | 2 | 2 | 2 | 106 |
+| last60d | 2026-11-01 | 3 | 60 | 2 | 3 | 2 | 117 |
+| 90d | 2026-10-02 | 5 | 74 | 2 | 5 | 2 | 145 |
+| last180d | 2026-07-04 | 11 | 132 | 2 | 10 | 4 | 260 |
+| 360d | 2026-01-05 | 18 | 151 | 2 | 17 | 5 | 314 |
+| last720d | 2025-01-10 | 21 | 172 | 2 | 47 | 5 | 562 |
 
 ## Release assets
 
@@ -211,4 +211,4 @@ Install metadata for watchexec lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:12:20Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:05:56Z._
