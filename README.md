@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,446 · **Forks**: 238 · **Open issues**: 377 · **Contributors**: 111
+- **Stars**: 7,449 · **Forks**: 239 · **Open issues**: 377 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 464 · **Open PRs**: 2 · **Closed issues**: 357 · **Open issues**: 20 · **Commits**: 1949
+- **Releases**: 123 · **Merged PRs**: 464 · **Open PRs**: 3 · **Closed issues**: 357 · **Open issues**: 20 · **Commits**: 1949
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 56 | 2 | 2 | 2 | 106 |
-| last60d | 2026-11-01 | 3 | 60 | 2 | 3 | 2 | 117 |
-| 90d | 2026-10-02 | 5 | 74 | 2 | 5 | 2 | 145 |
-| last180d | 2026-07-04 | 11 | 132 | 2 | 10 | 4 | 260 |
-| 360d | 2026-01-05 | 18 | 151 | 2 | 17 | 5 | 314 |
-| last720d | 2025-01-10 | 21 | 172 | 2 | 47 | 5 | 562 |
+| 30d | 2026-12-02 | 3 | 55 | 3 | 2 | 2 | 106 |
+| last60d | 2026-11-02 | 3 | 60 | 3 | 3 | 2 | 117 |
+| 90d | 2026-10-03 | 4 | 74 | 3 | 5 | 2 | 145 |
+| last180d | 2026-07-05 | 11 | 132 | 3 | 10 | 4 | 260 |
+| 360d | 2026-01-06 | 18 | 151 | 3 | 17 | 5 | 314 |
+| last720d | 2025-01-11 | 21 | 172 | 3 | 47 | 5 | 562 |
 
 ## Release assets
 
@@ -211,4 +211,4 @@ Install metadata for watchexec lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:05:56Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:08Z._
